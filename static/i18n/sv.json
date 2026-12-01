@@ -9,7 +9,7 @@
     "faq": "FAQ"
   },
   "hero": {
-    "badge": "v6.1.1 — Zero-Latency Edition",
+    "badge": "v6.1.5 — Zero-Latency Edition",
     "title": "Boosteroid Optimizer Plus",
     "subtitle": "Tvingad 4K • Uppskalning • Videofilter • 120 FPS",
     "description": "Förvandla din Boosteroid molnspelupplevelse med smart upplösningsskalning, avancerad videoförbättring och latensoptimering. Fungerar på vilken bildskärm som helst.",
@@ -54,7 +54,7 @@
       },
       "lowLatency": {
         "title": "Låg latens-läge",
-        "description": "Justerad jitterbuffert, återsändning av paket och högre mottagningstak; bithastigheten tvingas aldrig. WebGPU-rendering i en worker håller musen smidig.",
+        "description": "Justerad jitterbuffert, återsändning av paket och högre mottagningstak; bithastigheten tvingas aldrig. WebGPU-rendering i en worker håller musen smidig. I skjutspel skickas musrörelser så fort musen rapporterar dem.",
         "tag": "Ultrasnabb"
       },
       "dashboard": {

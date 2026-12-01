@@ -9,7 +9,7 @@
     "faq": "GYIK"
   },
   "hero": {
-    "badge": "v6.1.1 — Zero-Latency Edition",
+    "badge": "v6.1.5 — Zero-Latency Edition",
     "title": "Boosteroid Optimizer Plus",
     "subtitle": "Kényszerített 4K • Upscaling • Videószűrők • 120 FPS",
     "description": "Alakítsa át Boosteroid felhő gaming élményét intelligens felbontás-skálázással, fejlett videójavítással és késleltetés-optimalizálással. Bármilyen monitoron működik.",
@@ -54,7 +54,7 @@
       },
       "lowLatency": {
         "title": "Alacsony késleltetés mód",
-        "description": "Hangolt jitter puffer, csomag-újraküldés és magasabb vételi plafon; a bitrátát sosem kényszeríti. A workerben futó WebGPU renderelés simán tartja az egeret.",
+        "description": "Hangolt jitter puffer, csomag-újraküldés és magasabb vételi plafon; a bitrátát sosem kényszeríti. A workerben futó WebGPU renderelés simán tartja az egeret. Lövöldözős játékokban az egérmozgás azonnal elmegy, amint az egér jelzi.",
         "tag": "Ultra gyors"
       },
       "dashboard": {

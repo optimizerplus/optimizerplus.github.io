@@ -1,6 +1,6 @@
 # Boosteroid Optimizer Plus
 
-> Free, open-source (MIT) userscript for Tampermonkey or Violentmonkey that improves image quality, resolution and latency in the Boosteroid cloud gaming web player. Current stable version: 6.1.1. Author: Derfog. Not an official Boosteroid product.
+> Free, open-source (MIT) userscript for Tampermonkey or Violentmonkey that improves image quality, resolution and latency in the Boosteroid cloud gaming web player. Current stable version: 6.1.5. Author: Derfog. Not an official Boosteroid product.
 
 ## Key facts
 
@@ -18,6 +18,7 @@
 - Image filters: sharpening, denoise, deband, clarity, vibrance; presets Cinematic, Competitive, Comfort, Perfect Quality.
 - Rendering: WebGPU in a worker on Chrome and Edge so mouse input never stalls the video; WebGL2 fallback elsewhere.
 - Network: higher receive ceiling, packet retransmission and a tuned jitter buffer; the bitrate is never forced.
+- Mouse: in shooters, moves are sent as soon as the mouse reports them instead of once per displayed frame.
 - 120 FPS available on every screen.
 - Display: stretch mode without black borders, performance mode for weaker GPUs.
 

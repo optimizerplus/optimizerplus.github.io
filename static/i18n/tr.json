@@ -9,7 +9,7 @@
     "faq": "SSS"
   },
   "hero": {
-    "badge": "v6.1.1 — Zero-Latency Edition",
+    "badge": "v6.1.5 — Zero-Latency Edition",
     "title": "Boosteroid Optimizer Plus",
     "subtitle": "Zorunlu 4K • Upscaling • Video Filtreleri • 120 FPS",
     "description": "Akıllı çözünürlük ölçekleme, gelişmiş video iyileştirme ve gecikme optimizasyonu ile Boosteroid bulut oyun deneyiminizi dönüştürün. Her monitörde çalışır.",
@@ -54,7 +54,7 @@
       },
       "lowLatency": {
         "title": "Düşük Gecikme Modu",
-        "description": "Ayarlanmış jitter tamponu, paket yeniden iletimi ve daha yüksek alım sınırı; bit hızı asla zorlanmaz. Worker içinde WebGPU işleme fareyi akıcı tutar.",
+        "description": "Ayarlanmış jitter tamponu, paket yeniden iletimi ve daha yüksek alım sınırı; bit hızı asla zorlanmaz. Worker içinde WebGPU işleme fareyi akıcı tutar. Nişancı oyunlarında fare hareketleri, fare bildirir bildirmez gönderilir.",
         "tag": "Ultra Hızlı"
       },
       "dashboard": {

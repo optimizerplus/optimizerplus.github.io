@@ -9,7 +9,7 @@
     "faq": "FAQ"
   },
   "hero": {
-    "badge": "v6.1.1 — Zero-Latency Edition",
+    "badge": "v6.1.5 — Zero-Latency Edition",
     "title": "Boosteroid Optimizer Plus",
     "subtitle": "4K forțat • Upscaling • Filtre video • 120 FPS",
     "description": "Transformați experiența de cloud gaming Boosteroid cu scalare inteligentă a rezoluției, îmbunătățire video avansată și optimizare a latenței. Funcționează pe orice monitor.",
@@ -54,7 +54,7 @@
       },
       "lowLatency": {
         "title": "Mod Latență Scăzută",
-        "description": "Jitter buffer reglat, retransmisia pachetelor și o limită de recepție mai mare; bitrate-ul nu este niciodată forțat. Randarea WebGPU într-un worker păstrează mouse-ul fluid.",
+        "description": "Jitter buffer reglat, retransmisia pachetelor și o limită de recepție mai mare; bitrate-ul nu este niciodată forțat. Randarea WebGPU într-un worker păstrează mouse-ul fluid. În shootere, mișcările mouse-ului sunt trimise imediat ce mouse-ul le raportează.",
         "tag": "Ultra Rapid"
       },
       "dashboard": {

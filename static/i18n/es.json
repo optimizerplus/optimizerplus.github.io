@@ -9,7 +9,7 @@
     "faq": "FAQ"
   },
   "hero": {
-    "badge": "v6.1.1 — Edición Smart Quality",
+    "badge": "v6.1.5 — Edición Smart Quality",
     "title": "Boosteroid Optimizer Plus",
     "subtitle": "Forzar 4K • Upscaling Inteligente • Filtros de Video • 120 FPS",
     "description": "Transforma tu experiencia de cloud gaming en Boosteroid con escalado inteligente de resolución, mejoras de video avanzadas y optimización de latencia. Funciona en cualquier monitor.",
@@ -54,7 +54,7 @@
       },
       "lowLatency": {
         "title": "Modo Baja Latencia",
-        "description": "Jitter buffer ajustado, retransmisión de paquetes y techo de recepción más alto; la tasa de bits nunca se fuerza. El renderizado WebGPU en un worker mantiene el ratón fluido.",
+        "description": "Jitter buffer ajustado, retransmisión de paquetes y techo de recepción más alto; la tasa de bits nunca se fuerza. El renderizado WebGPU en un worker mantiene el ratón fluido. En los shooters, los movimientos del ratón se envían en cuanto el ratón los registra.",
         "tag": "Ultra Rápido"
       },
       "dashboard": {

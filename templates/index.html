@@ -659,14 +659,14 @@
               class="relative z-10 mt-5 pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-3 text-[11px]"
             >
               <div class="flex items-center gap-4">
-                <span class="text-boo-blue/30 hover:text-boo-green transition-colors cursor-default pixel-border px-1"
+                <span class="text-boo-blue/70 hover:text-boo-green transition-colors cursor-default pixel-border px-1"
                   >FREE</span
-                ><span class="text-white/30">•</span
-                ><span class="text-white/30 hover:text-boo-green transition-colors cursor-default">OPEN SOURCE</span
-                ><span class="text-white/30">•</span
-                ><span class="text-white/30 hover:text-boo-green transition-colors cursor-default">NO TRACKING</span>
+                ><span class="text-white/50">•</span
+                ><span class="text-white/60 hover:text-boo-green transition-colors cursor-default">OPEN SOURCE</span
+                ><span class="text-white/50">•</span
+                ><span class="text-white/60 hover:text-boo-green transition-colors cursor-default">NO TRACKING</span>
               </div>
-              <div class="text-white/20 flex items-center gap-2">
+              <div class="text-white/60 flex items-center gap-2">
                 <span class="w-1.5 h-1.5 bg-boo-green rounded-full animate-pulse shadow-[0_0_5px_#22c55e]"></span
                 >client-side only
               </div>
@@ -676,7 +676,7 @@
       </div>
     </div>
     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
-      <span class="text-xs text-white/30 uppercase tracking-widest font-mono">Scroll</span>
+      <span class="text-xs text-white/60 uppercase tracking-widest font-mono">Scroll</span>
       <div class="animate-bounce text-boo-blue neon-text">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5">
           <polyline points="6 9 12 15 18 9"></polyline>
@@ -1088,15 +1088,15 @@
         </div>
       </div>
       <div class="flex justify-center mt-12 gap-4">
-        <div class="flex items-center gap-2 text-xs font-mono text-white/30">
+        <div class="flex items-center gap-2 text-xs font-mono text-white/60">
           <span class="w-2 h-2 bg-pink-500/50 animate-pulse"></span><span>PLAYER 1</span>
         </div>
         <div class="text-white/20">|</div>
-        <div class="flex items-center gap-2 text-xs font-mono text-white/30">
+        <div class="flex items-center gap-2 text-xs font-mono text-white/60">
           <span class="w-2 h-2 bg-cyan-400/50 animate-pulse"></span><span>INSERT COIN</span>
         </div>
         <div class="text-white/20">|</div>
-        <div class="flex items-center gap-2 text-xs font-mono text-white/30">
+        <div class="flex items-center gap-2 text-xs font-mono text-white/60">
           <span class="w-2 h-2 bg-boo-green/50 animate-pulse"></span><span>PLAYER 2</span>
         </div>
       </div>
@@ -1223,7 +1223,7 @@
         </div>
         <div class="flex flex-wrap justify-center gap-3 mt-6">
           <button
-            class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-sm bg-boo-blue text-white shadow-[0_0_15px_rgba(0,163,255,0.5)]"
+            class="px-4 py-2 rounded-lg font-medium transition-all duration-300 text-sm bg-boo-blue text-boo-dark shadow-[0_0_15px_rgba(0,163,255,0.5)]"
             data-i18n="demo.presets.default"
           >
             {{ t.demo.presets.default }}</button
@@ -1249,7 +1249,7 @@
             {{ t.demo.presets.perfectQuality }}
           </button>
         </div>
-        <p class="text-center text-white/40 mt-6 text-sm">* <span data-i18n="demo.hint">{{ t.demo.hint }}</span></p>
+        <p class="text-center text-white/60 mt-6 text-sm">* <span data-i18n="demo.hint">{{ t.demo.hint }}</span></p>
       </div>
     </div>
   </section>
@@ -1432,7 +1432,7 @@
             <a
               href="https://boosteroid.com/go/b/fA5oF"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="sponsored noopener noreferrer"
               class="inline-flex items-center gap-1 text-boo-blue hover:text-boo-green transition-colors group/link"
               >Open Boosteroid<span class="group-hover/link:translate-x-1 transition-transform">→</span></a
             >
@@ -1440,7 +1440,7 @@
         </div>
       </div>
       <div class="text-center">
-        <p class="text-sm text-white/40 mb-6 font-mono uppercase tracking-wider" data-i18n="install.compatibleWith">
+        <p class="text-sm text-white/60 mb-6 font-mono uppercase tracking-wider" data-i18n="install.compatibleWith">
           {{ t.install.compatibleWith }}
         </p>
         <div class="flex flex-wrap items-center justify-center gap-8 sm:gap-12 text-white/60">
@@ -1647,7 +1647,7 @@
           ><a
             href="https://boosteroid.com/go/b/fA5oF"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored noopener noreferrer"
             class="group relative flex items-center gap-3 text-lg px-8 py-4 w-full sm:w-auto justify-center rounded-xl font-bold text-white overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(138,22,134,0.6)]"
             style="background: linear-gradient(135deg, #8a1686 0%, #b41aaf 50%, #d41fd2 100%)"
             ><span
@@ -1845,6 +1845,15 @@
             </div>
           </div>
         </div>
+        <p class="mt-10 text-center">
+          <a
+            href="/{% if lang != "en" %}{{ lang }}/{% endif %}guide/"
+            data-guide-link
+            class="text-boo-blue underline underline-offset-4 hover:text-white transition-colors"
+            data-i18n="faq.guideLink"
+            >{{ t.faq.guideLink }}</a
+          >
+        </p>
       </div>
     </div>
   </section>
@@ -1877,10 +1886,11 @@
           />
         </div>
         <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6">
-          <a href="#features" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium"
-            >Features</a
-          ><a href="#install" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium">Install</a
-          ><a href="#faq" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium">FAQ</a
+          <a href="#features" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium" data-i18n="nav.features"
+            >{{ t.nav.features }}</a
+          ><a href="#install" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium" data-i18n="nav.install">{{ t.nav.install }}</a
+          ><a href="#faq" class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium" data-i18n="nav.faq">{{ t.nav.faq }}</a
+          ><a href="/{% if lang != "en" %}{{ lang }}/{% endif %}guide/" data-guide-link class="text-white/60 hover:text-boo-blue transition-colors text-sm font-medium" data-i18n="nav.guide">{{ t.nav.guide }}</a
           ><span class="hidden sm:block w-px h-4 bg-white/20"></span
           ><a
             href="https://github.com/optimizerplus/optimizer-plus"
@@ -1900,7 +1910,7 @@
         <a
           href="https://boosteroid.com/go/b/fA5oF"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="sponsored noopener noreferrer"
           class="group relative px-5 py-2.5 rounded-xl text-white font-bold transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/30"
           style="background: linear-gradient(135deg, #8a1686 0%, #b41aaf 50%, #d41fd2 100%)"
           aria-label="Join Boosteroid"
@@ -1926,7 +1936,7 @@
           </div>
         </div>
       </div>
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/40">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/60">
         <p class="flex items-center gap-2">
           <span>© 2025–{{ now() | date(format="%Y") }} Boosteroid Optimizer Plus</span><span class="hidden sm:inline">•</span
           ><span class="hidden sm:inline"

@@ -35,6 +35,7 @@
       el.setAttribute('data-text', el.dataset.i18nText.split('|').map((k) => lookup(messages, k)).join(' '))
     })
     $$('[data-locale-code]').forEach((el) => { el.textContent = locale.toUpperCase() })
+    $$('[data-guide-link]').forEach((el) => { el.href = (locale === 'en' ? '' : '/' + locale) + '/guide/' })
   }
 
   function setLocale(l, persist) {
@@ -222,7 +223,7 @@
   }
   const IMAGES = ['/img/Deathstranding.webp', '/img/wherewind.webp']
   const PRESET_BASE = 'px-4 py-2 rounded-lg font-medium transition-all duration-300 text-sm '
-  const PRESET_ACTIVE = 'bg-boo-blue text-white shadow-[0_0_15px_rgba(0,163,255,0.5)]'
+  const PRESET_ACTIVE = 'bg-boo-blue text-boo-dark shadow-[0_0_15px_rgba(0,163,255,0.5)]'
   const PRESET_IDLE = 'bg-white/5 text-white/70 hover:bg-white/10 border border-white/10'
   const DOT_BASE = 'w-2.5 h-2.5 rounded-full transition-all '
   const DOT_ACTIVE = 'bg-boo-blue w-8'

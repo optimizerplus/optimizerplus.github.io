@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | 4K forțat și upscaling pentru cloud gaming",
-    "description": "Deblocați întregul potențial al experienței Boosteroid. Forțați rezoluția 4K, upscaling inteligent, filtre video și latență ultra-scăzută pe orice monitor."
+    "title": "Boosteroid Optimizer Plus: 4K, rezoluție și 120 FPS (gratuit)",
+    "description": "Script gratuit pentru Boosteroid în browser: joacă în 4K, schimbă rezoluția (și ultrawide), 120 FPS pe orice ecran, imagine mai clară și întârziere mai mică."
   },
   "nav": {
     "features": "Funcții",
     "install": "Instalare",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Ghid"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Este sigur / voi fi banat?",
-        "answer": "Acest script rulează doar pe partea clientului în browser. Nu modifică fișierele jocului sau serverele Boosteroid. Zero risc de ban. Gândiți-vă la el ca la ajustarea setărilor monitorului sau clarității driverului GPU."
+        "answer": "Scriptul rulează doar în browserul tău. Schimbă felul în care browserul primește și afișează streamul. Nu atinge niciodată jocurile sau serverele Boosteroid, la fel ca setările monitorului sau claritatea din driverul plăcii video. Este un proiect neoficial făcut de un fan, nu de Boosteroid: îl folosești pe propriul risc."
       },
       "q4": {
         "question": "De ce îmi scade FPS-ul cu filtrele activate?",
-        "answer": "Filtrele grele (Claritate, Reducere zgomot, Deband) sunt intensive GPU. Activați modul performanță prin Ctrl+Alt+P sau panoul de control. Scriptul ajustează automat intensitatea filtrelor pe baza nivelului dispozitivului."
+        "answer": "Filtrele grele (Claritate, Reducere zgomot, Deband) solicită mult placa video. Activează Mod Performanță în panoul Optimizer Plus din meniul jocului. Scriptul adaptează și intensitatea filtrelor la nivelul dispozitivului tău."
       },
       "q5": {
         "question": "Ce codec folosește scriptul?",
@@ -115,23 +116,24 @@
         "question": "Cum controlez optimizatorul?",
         "answer": "Porniți un joc pe Boosteroid și deschideți meniul din joc: Optimizer Plus își adaugă acolo panoul (rezoluție, presetări, filtre, upscaling, Modul Performanță). Pe panoul de control Boosteroid, un widget flotant vă permite să alegeți rezoluția înainte de a porni un joc."
       }
-    }
+    },
+    "guideLink": "Cel mai bun browser, rezoluție și setări: citește ghidul"
   },
   "download": {
     "badge": "GATA DE DESCĂRCARE",
     "title": "Pregătit să-ți Îmbunătățești",
     "titleHighlight": "Experiența Cloud Gaming?",
-    "description": "Alătură-te miilor de jucători care deja",
-    "descriptionFree": "se bucură de o experiență mai bună de cloud gaming.",
-    "descriptionEnd": "Gratuit, Open Source și puternic.",
-    "feature4K": "Suport 4K",
-    "featureVisuals": "Grafică Îmbunătățită",
-    "featureLatency": "Latență Mai Mică",
-    "installButton": "Instalează Script Tampermonkey",
+    "description": "Descarcă Boosteroid Optimizer Plus",
+    "descriptionFree": "gratuit",
+    "descriptionEnd": "și bucură-te de cloud gaming la cel mai bun nivel:",
+    "feature4K": "rezoluție 4K",
+    "featureVisuals": "imagine îmbunătățită",
+    "featureLatency": "latență foarte mică",
+    "installButton": "Instalează Scriptul",
     "githubButton": "Vizualizează pe GitHub",
-    "joinButton": "Alătură-te pe Discord",
-    "requiresTampermonkey": "Necesită extensia Tampermonkey",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Alătură-te Boosteroid",
+    "requiresTampermonkey": "Necesită extensia Tampermonkey.",
+    "mobileCompatible": "Merge și pe mobil: telefoane, tablete și mod PWA",
     "getItHere": "descarcă de aici"
   },
   "demo": {

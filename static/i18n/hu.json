@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Kényszerített 4K és upscaling felhő gaminghez",
-    "description": "Oldja fel Boosteroid élményének teljes potenciálját. Kényszerítse ki a 4K felbontást, intelligens upscalinget, videószűrőket és ultraalacsony késleltetést bármilyen monitoron."
+    "title": "Boosteroid Optimizer Plus: 4K, felbontás és 120 FPS (ingyenes)",
+    "description": "Ingyenes szkript a böngészős Boosteroidhoz: játssz 4K-ban, válts felbontást (ultraszélest is), 120 FPS bármilyen képernyőn, élesebb kép, kisebb késleltetés."
   },
   "nav": {
     "features": "Funkciók",
     "install": "Telepítés",
-    "faq": "GYIK"
+    "faq": "GYIK",
+    "guide": "Útmutató"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Biztonságos / kitiltanak?",
-        "answer": "Ez a szkript csak kliensoldalon fut a böngészőjében. Nem módosítja a játékfájlokat vagy a Boosteroid szervereket. Nulla kitiltási kockázat. Gondoljon rá úgy, mint a monitor beállításainak vagy a GPU driver élességének módosítása."
+        "answer": "A szkript csak a böngésződben fut. Azt változtatja meg, hogyan fogadja és jeleníti meg a böngésző a streamet. Soha nem nyúl a játékokhoz vagy a Boosteroid szervereihez, mint a monitor beállításai vagy a videokártya-illesztő élesítése. Nem hivatalos rajongói projekt, nem a Boosteroid készíti: saját felelősségedre használd."
       },
       "q4": {
         "question": "Miért csökken az FPS-em bekapcsolt szűrőkkel?",
-        "answer": "A nehéz szűrők (Tisztaság, Zajcsökkentés, Deband) GPU-intenzívek. Kapcsolja be a teljesítmény módot Ctrl+Alt+P-vel vagy a vezérlőpulttal. A szkript automatikusan állítja a szűrő intenzitást az eszköz szintje alapján."
+        "answer": "A nehéz szűrők (Tisztaság, Zajcsökkentés, Deband) erősen terhelik a GPU-t. Kapcsold be a Teljesítmény módot a játékmenü Optimizer Plus paneljén. A szkript a szűrők erősségét is az eszközöd szintjéhez igazítja."
       },
       "q5": {
         "question": "Milyen kodeket használ a szkript?",
@@ -115,23 +116,24 @@
         "question": "Hogyan irányítsam az optimalizálót?",
         "answer": "Indíts el egy játékot a Boosteroidon, és nyisd meg a játékon belüli menüt: az Optimizer Plus ott adja hozzá a paneljét (felbontás, presetek, szűrők, felskálázás, Teljesítmény mód). A Boosteroid irányítópultján egy lebegő widgettel a játék indítása előtt választhatsz felbontást."
       }
-    }
+    },
+    "guideLink": "Legjobb böngésző, felbontás és beállítások: olvasd el az útmutatót"
   },
   "download": {
     "badge": "LETÖLTÉSRE KÉSZ",
     "title": "Kész Javítani a",
     "titleHighlight": "Felhő Játékodon?",
-    "description": "Csatlakozz ezrekhez, akik már",
-    "descriptionFree": "élvezik a jobb felhő játék élményt.",
-    "descriptionEnd": "Ingyenes, Nyílt Forrású és Hatékony.",
-    "feature4K": "4K Támogatás",
-    "featureVisuals": "Javított Grafika",
-    "featureLatency": "Alacsonyabb Késleltetés",
-    "installButton": "Tampermonkey Script Telepítése",
+    "description": "Töltsd le a Boosteroid Optimizer Plust",
+    "descriptionFree": "ingyen",
+    "descriptionEnd": "és élvezd a felhőalapú játékot a legjobb formájában:",
+    "feature4K": "4K felbontás",
+    "featureVisuals": "jobb kép",
+    "featureLatency": "nagyon alacsony késleltetés",
+    "installButton": "Szkript telepítése",
     "githubButton": "Megtekintés GitHub-on",
-    "joinButton": "Csatlakozás Discord-hoz",
-    "requiresTampermonkey": "Tampermonkey bővítmény szükséges",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Csatlakozás a Boosteroidhoz",
+    "requiresTampermonkey": "Tampermonkey bővítmény szükséges.",
+    "mobileCompatible": "Mobilon is működik: telefonok, tabletek és PWA mód",
     "getItHere": "töltse le itt"
   },
   "demo": {

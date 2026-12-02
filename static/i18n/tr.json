@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Zorunlu 4K ve Bulut Oyunlar için Upscaling",
-    "description": "Boosteroid deneyiminizin tam potansiyelini açın. Herhangi bir monitörde 4K çözünürlük, akıllı upscaling, video filtreleri ve ultra düşük gecikme zorlayın."
+    "title": "Boosteroid Optimizer Plus: 4K, çözünürlük ve 120 FPS (ücretsiz)",
+    "description": "Tarayıcıda Boosteroid için ücretsiz betik: 4K oynayın, çözünürlüğü değiştirin (ultra geniş de), her ekranda 120 FPS, daha net görüntü ve daha az gecikme."
   },
   "nav": {
     "features": "Özellikler",
     "install": "Kurulum",
-    "faq": "SSS"
+    "faq": "SSS",
+    "guide": "Rehber"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Güvenli mi / yasaklanır mıyım?",
-        "answer": "Bu script sadece tarayıcınızda istemci tarafında çalışır. Oyun dosyalarını veya Boosteroid sunucularını değiştirmez. Sıfır yasaklanma riski. Bunu monitör ayarlarınızı veya GPU sürücü keskinliğini ayarlamak gibi düşünün."
+        "answer": "Betik yalnızca tarayıcınızda çalışır. Tarayıcının yayını nasıl aldığını ve gösterdiğini değiştirir. Oyunlara veya Boosteroid sunucularına asla dokunmaz; monitör ayarları ya da ekran kartı sürücüsündeki keskinleştirme gibidir. Boosteroid tarafından yapılmayan, resmi olmayan bir hayran projesidir: kullanım riski size aittir."
       },
       "q4": {
         "question": "Filtreler açıkken FPS'm neden düşüyor?",
-        "answer": "Ağır filtreler (Netlik, Gürültü Azaltma, Deband) GPU yoğun. Ctrl+Alt+P veya kontrol paneli ile performans modunu etkinleştirin. Script, cihaz seviyenize göre filtre yoğunluğunu otomatik ayarlar."
+        "answer": "Ağır filtreler (Netlik, Gürültü Azaltma, Deband) GPU'yu çok yorar. Oyun menüsündeki Optimizer Plus panelinden Performans Modu'nu açın. Betik, filtre gücünü cihazınızın seviyesine de göre ayarlar."
       },
       "q5": {
         "question": "Script hangi codec'i kullanıyor?",
@@ -115,23 +116,24 @@
         "question": "Optimize edici nasıl kontrol edilir?",
         "answer": "Boosteroid'de bir oyun başlatın ve oyun içi menüyü açın: Optimizer Plus panelini oraya ekler (çözünürlük, presetler, filtreler, ölçekleme, Performans Modu). Boosteroid panosunda, kayan bir widget oyunu başlatmadan önce çözünürlüğü seçmenizi sağlar."
       }
-    }
+    },
+    "guideLink": "En iyi tarayıcı, çözünürlük ve ayarlar: rehberi okuyun"
   },
   "download": {
     "badge": "İNDİRME HAZIR",
     "title": "Bulut Oyununu Geliştirmeye",
     "titleHighlight": "Hazır mısın?",
-    "description": "Zaten daha iyi bir bulut oyun deneyiminden",
-    "descriptionFree": "keyif alan binlerce oyuncuya katılın.",
-    "descriptionEnd": "Ücretsiz, Açık Kaynak ve Güçlü.",
-    "feature4K": "4K Desteği",
-    "featureVisuals": "Gelişmiş Görseller",
-    "featureLatency": "Düşük Gecikme",
-    "installButton": "Tampermonkey Script'ı Yükle",
+    "description": "Boosteroid Optimizer Plus'ı",
+    "descriptionFree": "ücretsiz",
+    "descriptionEnd": "indirin ve bulut oyununun en iyisini yaşayın:",
+    "feature4K": "4K çözünürlük",
+    "featureVisuals": "daha iyi görüntü",
+    "featureLatency": "çok düşük gecikme",
+    "installButton": "Betiği Yükle",
     "githubButton": "GitHub'da Gör",
-    "joinButton": "Discord'a Katıl",
-    "requiresTampermonkey": "Tampermonkey eklentisi gerektirir",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Boosteroid'e Katıl",
+    "requiresTampermonkey": "Tampermonkey eklentisi gerektirir.",
+    "mobileCompatible": "Mobilde de çalışır: telefonlar, tabletler ve PWA modu",
     "getItHere": "buradan indirin"
   },
   "demo": {

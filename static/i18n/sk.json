@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Vynútená 4K a upscaling pre cloud gaming",
-    "description": "Odomknite plný potenciál vášho zážitku z Boosteroidu. Vynúťte 4K rozlíšenie, inteligentný upscaling, video filtre a ultra-nízku latenciu na akomkoľvek monitore."
+    "title": "Boosteroid Optimizer Plus: 4K, rozlíšenie a 120 FPS (zadarmo)",
+    "description": "Bezplatný skript pre Boosteroid v prehliadači: hrajte v 4K, zmeňte rozlíšenie (aj ultrawide), 120 FPS na každej obrazovke, ostrejší obraz a menšie oneskorenie."
   },
   "nav": {
     "features": "Funkcie",
     "install": "Inštalácia",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Návod"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Je to bezpečné / dostanem ban?",
-        "answer": "Tento skript beží iba na strane klienta vo vašom prehliadači. Nemení herné súbory ani servery Boosteroidu. Nulové riziko banu. Predstavte si to ako úpravu nastavení monitora alebo ostrosti v ovládači GPU."
+        "answer": "Skript beží iba vo vašom prehliadači. Mení, ako prehliadač stream prijíma a zobrazuje. Nikdy nesiaha na hry ani na servery Boosteroidu, podobne ako nastavenia monitora alebo doostrenie v ovládači grafiky. Je to neoficiálny fanúšikovský projekt, nevytvára ho Boosteroid: používate ho na vlastné riziko."
       },
       "q4": {
         "question": "Prečo mi klesá FPS so zapnutými filtrami?",
-        "answer": "Ťažké filtre (Clarity, Redukcia šumu, Deband) sú náročné na GPU. Povoľte režim výkonu cez Ctrl+Alt+P alebo ovládací panel. Skript automaticky upravuje intenzitu filtrov podľa úrovne vášho zariadenia."
+        "answer": "Náročné filtre (Clarity, Redukcia šumu, Deband) veľmi zaťažujú GPU. Zapnite Režim výkonu v paneli Optimizer Plus v hernom menu. Skript tiež prispôsobuje silu filtrov triede vášho zariadenia."
       },
       "q5": {
         "question": "Aký kodek skript používa?",
@@ -115,23 +116,24 @@
         "question": "Ako ovládať optimalizátor?",
         "answer": "Spustite hru na Boosteroid a otvorte herné menu: Optimizer Plus tam pridá svoj panel (rozlíšenie, presety, filtre, upscaling, režim výkonu). Na nástenke Boosteroid umožňuje plávajúci widget zvoliť rozlíšenie pred spustením hry."
       }
-    }
+    },
+    "guideLink": "Najlepší prehliadač, rozlíšenie a nastavenia: prečítajte si návod"
   },
   "download": {
     "badge": "PRIPRAVENÉ NA STIAHNUTIE",
     "title": "Pripravený Vylepšiť Svoj",
     "titleHighlight": "Cloud Gaming?",
-    "description": "Pripojte sa k tisícom hráčov, ktorí si už",
-    "descriptionFree": "užívajú lepší zážitok z cloud gamingu.",
-    "descriptionEnd": "Zadarmo, Open Source a výkonný.",
-    "feature4K": "Podpora 4K",
-    "featureVisuals": "Vylepšená Grafika",
-    "featureLatency": "Nižšia Latencia",
-    "installButton": "Inštalovať Tampermonkey Script",
+    "description": "Stiahnite si Boosteroid Optimizer Plus",
+    "descriptionFree": "zadarmo",
+    "descriptionEnd": "a užite si cloud gaming v najlepšej podobe:",
+    "feature4K": "rozlíšenie 4K",
+    "featureVisuals": "lepší obraz",
+    "featureLatency": "veľmi nízka latencia",
+    "installButton": "Inštalovať skript",
     "githubButton": "Zobraziť na GitHub",
-    "joinButton": "Pripojiť sa na Discord",
-    "requiresTampermonkey": "Vyžaduje rozšírenie Tampermonkey",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Pridať sa k Boosteroid",
+    "requiresTampermonkey": "Vyžaduje rozšírenie Tampermonkey.",
+    "mobileCompatible": "Funguje aj na mobile: telefóny, tablety a režim PWA",
     "getItHere": "stiahnite tu"
   },
   "demo": {

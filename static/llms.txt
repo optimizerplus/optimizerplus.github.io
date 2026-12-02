@@ -25,6 +25,7 @@
 ## Links
 
 - [Website](https://optimizerplus.github.io/): overview, live preset demo, installation guide, FAQ (15 languages, e.g. /fr/, /de/)
+- [Guide: best browser, resolution and settings for Boosteroid](https://optimizerplus.github.io/guide/): Chrome or Edge, how to change the resolution or get 4K, 120 FPS, codec, presets, lower input lag (15 languages, e.g. /fr/guide/)
 - [Source code and README](https://github.com/optimizerplus/optimizer-plus)
 - [Latest release](https://github.com/optimizerplus/optimizer-plus/releases/latest)
 - [Changelog](https://github.com/optimizerplus/optimizer-plus/blob/main/CHANGELOG.md)

@@ -4,9 +4,6 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" as="image" href="/logo.webp" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@300;400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="/style.css" />
     <meta name="generator" content="Derfog&#x27;s custom stack - Not an AI template" />
     <meta name="theme-color" content="#00a3ff" />
@@ -15,10 +12,12 @@
     {%- set l = lang | default(value="en") %}
     {%- set t = load_data(path="static/i18n/" ~ l ~ ".json") %}
     {%- set locales = ["en", "fr", "de", "es", "it", "pt", "pl", "ru", "uk", "cs", "sk", "hu", "ro", "tr", "sv"] %}
-    {%- set og = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "pt": "pt_PT", "pl": "pl_PL", "ru": "ru_RU", "uk": "uk_UA", "cs": "cs_CZ", "sk": "sk_SK", "hu": "hu_HU", "ro": "ro_RO", "tr": "tr_TR", "sv": "sv_SE"} %}
+    {%- set og = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "pt": "pt_BR", "pl": "pl_PL", "ru": "ru_RU", "uk": "uk_UA", "cs": "cs_CZ", "sk": "sk_SK", "hu": "hu_HU", "ro": "ro_RO", "tr": "tr_TR", "sv": "sv_SE"} %}
     {%- set page_url = config.base_url ~ "/" %}{% if l != "en" %}{% set page_url = page_url ~ l ~ "/" %}{% endif %}
+    {%- block meta %}
     <title>{{ t.meta.title }}</title>
     <meta name="description" content="{{ t.meta.description }}" />
+    {%- endblock meta %}
     <link rel="author" href="https://github.com/Derfogd" />
     <meta name="author" content="Derfog" />
     <link rel="manifest" href="/site.webmanifest" />

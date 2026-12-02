@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Force 4K & Upscaling for Cloud Gaming",
-    "description": "Unlock the full potential of your Boosteroid cloud gaming experience. Force 4K resolution, smart upscaling, video enhancement filters, and ultra-low latency on any monitor."
+    "title": "Boosteroid Optimizer Plus: 4K, Resolution & 120 FPS (Free)",
+    "description": "Free script for Boosteroid in the browser: play in 4K, change the resolution (ultrawide too), get 120 FPS on any screen, a sharper image and lower input lag."
   },
   "nav": {
     "features": "Features",
     "install": "Install",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Guide"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Is this safe / will I get banned?",
-        "answer": "This script only works client-side in your browser. It doesn't modify game files or Boosteroid servers. Zero risk of bans. Think of it like adjusting monitor settings or GPU driver sharpening."
+        "answer": "The script runs only in your browser. It changes how your browser receives and shows the stream. It never touches the games or Boosteroid's servers, like monitor settings or GPU driver sharpening. It is an unofficial fan project, not made by Boosteroid: use it at your own risk."
       },
       "q4": {
         "question": "Why does my FPS drop with filters enabled?",
-        "answer": "Heavy filters (Clarity, Denoise, Deband) are GPU-intensive. Enable Performance Mode via Ctrl+Alt+P or dashboard. The script auto-adjusts filter intensity based on your device tier."
+        "answer": "Heavy filters (Clarity, Denoise, Deband) use a lot of GPU. Turn on Performance Mode in the Optimizer Plus panel of the in-game menu. The script also adapts filter strength to your device tier."
       },
       "q5": {
         "question": "Which codec does the script use?",
@@ -115,7 +116,8 @@
         "question": "How do I control the optimizer?",
         "answer": "Start a game on Boosteroid and open the in-game menu: Optimizer Plus adds its panel there (resolution, presets, filters, upscaling, Performance Mode). On the Boosteroid dashboard, a floating widget lets you pick the resolution before launching a game."
       }
-    }
+    },
+    "guideLink": "Best browser, resolution and settings: read the guide"
   },
   "download": {
     "badge": "READY TO DOWNLOAD",
@@ -123,7 +125,7 @@
     "titleHighlight": "Cloud Gaming?",
     "description": "Download Boosteroid Optimizer Plus",
     "descriptionFree": "for free",
-    "descriptionEnd": "and experience cloud gaming at its finest.",
+    "descriptionEnd": "and experience cloud gaming at its finest:",
     "feature4K": "4K resolution",
     "featureVisuals": "enhanced visuals",
     "featureLatency": "ultra-low latency",

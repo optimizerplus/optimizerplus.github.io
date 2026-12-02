@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% block meta %}
+    <title>{{ section.title }}</title>
+    <meta name="description" content="{{ section.description }}" />
+{%- endblock meta %}
+{% block seo %}
+    {%- set l = lang %}
+    {%- set t = load_data(path="static/i18n/" ~ l ~ ".json") %}
+    {%- set og = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "pt": "pt_BR", "pl": "pl_PL", "ru": "ru_RU", "uk": "uk_UA", "cs": "cs_CZ", "sk": "sk_SK", "hu": "hu_HU", "ro": "ro_RO", "tr": "tr_TR", "sv": "sv_SE"} %}
+    {%- set home = config.base_url ~ "/" %}{% if l != "en" %}{% set home = home ~ l ~ "/" %}{% endif %}
+    <link rel="canonical" href="{{ section.permalink }}" />
+    {%- for tr in section.translations %}
+    <link rel="alternate" hreflang="{{ tr.lang }}" href="{{ tr.permalink }}" />
+    {%- endfor %}
+    <link rel="alternate" hreflang="x-default" href="{{ config.base_url }}/guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Boosteroid Optimizer Plus" />
+    <meta property="og:title" content="{{ section.title }}" />
+    <meta property="og:description" content="{{ section.description }}" />
+    <meta property="og:url" content="{{ section.permalink }}" />
+    <meta property="og:locale" content="{{ og[l] }}" />
+    <meta property="og:image" content="{{ config.base_url }}/og-image.png" />
+    <meta property="og:image:alt" content="Boosteroid Optimizer Plus logo" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{{ section.title }}" />
+    <meta name="twitter:description" content="{{ section.description }}" />
+    <meta name="twitter:image" content="{{ config.base_url }}/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "TechArticle",
+            "@id": "{{ section.permalink }}#article",
+            "headline": {{ section.title | json_encode() | safe }},
+            "description": {{ section.description | json_encode() | safe }},
+            "inLanguage": "{{ l }}",
+            "url": "{{ section.permalink }}",
+            "image": "{{ config.base_url }}/og-image.png",
+            "dateModified": "{{ section.extra.updated }}",
+            "author": { "@type": "Person", "@id": "https://github.com/Derfogd#person", "name": "Derfog", "url": "https://github.com/Derfogd" },
+            "publisher": { "@id": "https://github.com/Derfogd#person" },
+            "about": { "@id": "{{ config.base_url }}/#software" },
+            "isPartOf": { "@id": "{{ config.base_url }}/#website" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Boosteroid Optimizer Plus", "item": "{{ home }}" },
+              { "@type": "ListItem", "position": 2, "name": {{ t.nav.guide | json_encode() | safe }}, "item": "{{ section.permalink }}" }
+            ]
+          }
+        ]
+      }
+    </script>
+{%- endblock seo %}
+{% block body %}
+{%- set l = lang %}
+{%- set t = load_data(path="static/i18n/" ~ l ~ ".json") %}
+{%- set home = "/" %}{% if l != "en" %}{% set home = "/" ~ l ~ "/" %}{% endif %}
+{%- set names = {"en": "English", "fr": "Français", "de": "Deutsch", "es": "Español", "it": "Italiano", "pt": "Português", "pl": "Polski", "ru": "Русский", "uk": "Українська", "cs": "Čeština", "sk": "Slovenčina", "hu": "Magyar", "ro": "Română", "tr": "Türkçe", "sv": "Svenska"} %}
+<a
+  href="#main-content"
+  class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-boo-blue focus:text-white focus:rounded-lg"
+  >Skip to main content</a
+>
+<header class="border-b border-white/10 bg-boo-dark/80">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+    <a href="{{ home }}" class="flex items-center gap-3 font-bold text-white hover:text-boo-blue transition-colors">
+      <img src="/logo.webp" width="40" height="40" alt="" class="w-10 h-10" />
+      <span>Optimizer Plus</span>
+    </a>
+    <a href="{{ home }}#download" class="opt-btn-primary text-sm px-4 py-2">{{ t.download.installButton }}</a>
+  </div>
+</header>
+<main id="main-content" class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+  <nav aria-label="Breadcrumb" class="text-sm text-white/60 mb-6">
+    <a href="{{ home }}" class="hover:text-boo-blue transition-colors">Boosteroid Optimizer Plus</a>
+    <span aria-hidden="true"> / </span><span aria-current="page">{{ t.nav.guide }}</span>
+  </nav>
+  <article class="guide">
+    <h1 class="text-3xl sm:text-4xl font-bold mb-6"><span class="opt-text-gradient">{{ section.title }}</span></h1>
+    {{ section.content | safe }}
+  </article>
+  <div class="mt-12 p-6 rounded-2xl border border-boo-blue/30 bg-boo-blue/5 flex flex-col sm:flex-row gap-4 justify-center">
+    <a
+      href="https://raw.githubusercontent.com/optimizerplus/optimizer-plus/main/Boosteroid-Optimizer-Plus.user.js"
+      class="opt-btn-primary px-6 py-3 text-center"
+      >{{ t.download.installButton }}</a
+    >
+    <a
+      href="https://github.com/optimizerplus/optimizer-plus"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="opt-btn-secondary px-6 py-3 text-center"
+      >{{ t.download.githubButton }}</a
+    >
+    <a
+      href="https://boosteroid.com/go/b/fA5oF"
+      target="_blank"
+      rel="sponsored noopener noreferrer"
+      class="px-6 py-3 rounded-xl font-bold text-white text-center"
+      style="background: linear-gradient(135deg, #8a1686 0%, #b41aaf 50%, #d41fd2 100%)"
+      >{{ t.download.joinButton }}</a
+    >
+  </div>
+  <nav aria-label="Language" class="mt-12 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+    {%- for tr in section.translations | sort(attribute="lang") %}
+    {%- if tr.lang == l %}
+    <span class="text-boo-blue" aria-current="page">{{ names[tr.lang] }}</span>
+    {%- else %}
+    <a href="{{ tr.permalink }}" hreflang="{{ tr.lang }}" lang="{{ tr.lang }}" class="text-white/60 hover:text-boo-blue transition-colors">{{ names[tr.lang] }}</a>
+    {%- endif %}
+    {%- endfor %}
+  </nav>
+</main>
+<footer class="border-t border-white/10 py-8 text-center text-sm text-white/60">
+  © 2025–{{ now() | date(format="%Y") }} Boosteroid Optimizer Plus ·
+  <a href="https://github.com/Derfogd" target="_blank" rel="noopener noreferrer" class="text-boo-blue hover:text-white transition-colors">Derfog</a>
+</footer>
+{% endblock body %}

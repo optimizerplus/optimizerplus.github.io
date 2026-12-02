@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Forçar 4K e Upscaling para Cloud Gaming",
-    "description": "Desbloqueie todo o potencial da sua experiência Boosteroid. Force resolução 4K, upscaling inteligente, filtros de vídeo e latência ultra baixa em qualquer monitor."
+    "title": "Boosteroid Optimizer Plus: 4K, resolução e 120 FPS (grátis)",
+    "description": "Script grátis para o Boosteroid no navegador: jogue em 4K, mude a resolução (ultrawide também), 120 FPS em qualquer tela, imagem mais nítida e menos input lag."
   },
   "nav": {
     "features": "Recursos",
     "install": "Instalar",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Guia"
   },
   "hero": {
     "badge": "v6.1.5 — Edição Smart Quality",
@@ -29,32 +30,32 @@
       },
       "resolutionDetector": {
         "title": "Detector de Resolução Inteligente",
-        "description": "Resoluções nativa, 4K e ultrawide (21:9, 32:9), ajustadas às que o servidor Boosteroid aceita. 120 FPS em qualquer ecrã.",
+        "description": "Resoluções nativa, 4K e ultrawide (21:9, 32:9), ajustadas às que o servidor da Boosteroid aceita. 120 FPS em qualquer tela.",
         "tag": "Ultrawide"
       },
       "presets": {
         "title": "5 Presets Pro",
-        "description": "Padrão, Cinemático, Competitivo, Conforto, Qualidade Perfeita: cada um está afinado para uma forma de jogar diferente. Escolhe-se no menu do jogo.",
+        "description": "Padrão, Cinematográfico, Competitivo, Conforto, Qualidade Perfeita: cada um é ajustado para um jeito diferente de jogar. Escolha no menu do jogo.",
         "tag": "5 Presets"
       },
       "videoFilters": {
         "title": "Filtros de Vídeo Avançados",
-        "description": "Nitidez, redução de ruído, anti-banding, claridade e vibração, processados na GPU (WebGPU, alternativa WebGL2). O Modo Desempenho torna-os mais leves para o máximo de FPS.",
+        "description": "Nitidez, redução de ruído, anti-banding, clareza e vibração, processados na placa de vídeo (WebGPU, com WebGL2 como alternativa). O Modo de Desempenho deixa os filtros mais leves para o máximo de FPS.",
         "tag": "GPU"
       },
       "adaptiveQuality": {
         "title": "Upscaling FSR",
-        "description": "Quando o stream é mais pequeno do que o ecrã, o AMD FSR 1 (EASU + RCAS) amplia-o para a resolução do ecrã em vez de um esticar desfocado do navegador.",
+        "description": "Quando o stream é menor que a sua tela, o AMD FSR 1 (EASU + RCAS) amplia a imagem para a resolução da tela, em vez do esticamento borrado do navegador.",
         "tag": "FSR 1"
       },
       "codecSelector": {
         "title": "Seletor de Codec Inteligente",
-        "description": "AV1 quando a GPU o descodifica por hardware; caso contrário, HEVC ou H.264. Escolha automática. O AV1 dá uma imagem mais nítida com o mesmo bitrate.",
+        "description": "AV1 quando a placa de vídeo decodifica por hardware; caso contrário, HEVC ou H.264. Escolha automática. O AV1 dá uma imagem mais nítida com o mesmo bitrate.",
         "tag": "AV1 Ready"
       },
       "lowLatency": {
         "title": "Modo Baixa Latência",
-        "description": "Jitter buffer afinado, retransmissão de pacotes e limite de receção mais alto; o bitrate nunca é forçado. A renderização WebGPU num worker mantém o rato fluido. Nos jogos de tiro, os movimentos do rato são enviados assim que o rato os regista.",
+        "description": "Jitter buffer ajustado, retransmissão de pacotes e limite de recepção mais alto; o bitrate nunca é forçado. A renderização WebGPU em um worker deixa o mouse fluido. Nos jogos de tiro, os movimentos do mouse são enviados assim que o mouse os registra.",
         "tag": "Ultra Rápido"
       },
       "dashboard": {
@@ -93,45 +94,46 @@
     "items": {
       "q1": {
         "question": "Preciso de um monitor 4K para usar isto?",
-        "answer": "Não! O Detector de Resolução Inteligente gera resoluções personalizadas (1080p, 2K, 4K) alinhadas à proporção exata da sua tela. Boosteroid renderiza em resolução maior, depois reduz a escala para saída mais nítida mesmo em display 1080p."
+        "answer": "Não! O Detector de Resolução Inteligente gera resoluções personalizadas (1080p, 2K, 4K) alinhadas à proporção exata da sua tela. A Boosteroid renderiza em resolução maior, depois o navegador reduz a escala para uma imagem mais nítida mesmo em tela 1080p."
       },
       "q2": {
         "question": "Quais são os 5 presets disponíveis?",
-        "answer": "① Padrão (Equilibrado para a maioria) ② Cinemático (Cores ricas e contraste profundo) ③ Competitivo (Processamento mínimo para velocidade) ④ Conforto (Tons quentes para conforto visual) ⑤ Qualidade Perfeita (Melhoria máxima). Escolha um no menu do jogo. Se alterar uma definição, passa a Personalizado."
+        "answer": "① Padrão (Equilibrado para a maioria) ② Cinematográfico (Cores ricas e contraste profundo) ③ Competitivo (Processamento mínimo para velocidade) ④ Conforto (Tons quentes para conforto visual) ⑤ Qualidade Perfeita (Melhoria máxima). Escolha um no menu do jogo. Se você mudar uma configuração, o preset vira Personalizado."
       },
       "q3": {
         "question": "É seguro / serei banido?",
-        "answer": "Este script só funciona do lado do cliente no seu navegador. Não modifica arquivos do jogo ou servidores Boosteroid. Zero risco de banimento. Pense nisso como ajustar configurações do monitor ou nitidez do driver GPU."
+        "answer": "O script roda só no seu navegador. Ele muda a forma como o navegador recebe e mostra o stream. Ele nunca mexe nos jogos nem nos servidores da Boosteroid, como as configurações do monitor ou a nitidez do driver da placa de vídeo. É um projeto não oficial feito por fãs, não pela Boosteroid: use por sua conta e risco."
       },
       "q4": {
         "question": "Por que meus FPS caem com os filtros ativados?",
-        "answer": "Filtros pesados (Clareza, Redução de ruído, Deband) são intensivos em GPU. Ative o Modo Desempenho via Ctrl+Alt+P ou dashboard. O script ajusta automaticamente a intensidade dos filtros baseado no nível do seu dispositivo."
+        "answer": "Filtros pesados (Clareza, Redução de ruído, Deband) exigem muito da placa de vídeo. Ative o Modo de Desempenho no painel do Optimizer Plus, no menu do jogo. O script também ajusta a intensidade dos filtros ao nível do seu dispositivo."
       },
       "q5": {
         "question": "Qual codec o script usa?",
-        "answer": "AV1 quando a GPU o descodifica por hardware; caso contrário, HEVC ou H.264. Escolha automática. O AV1 dá uma imagem mais nítida com o mesmo bitrate."
+        "answer": "AV1 quando a placa de vídeo decodifica por hardware; caso contrário, HEVC ou H.264. Escolha automática. O AV1 dá uma imagem mais nítida com o mesmo bitrate."
       },
       "q6": {
-        "question": "Como controlo o otimizador?",
-        "answer": "Inicie um jogo na Boosteroid e abra o menu do jogo: o Optimizer Plus adiciona lá o seu painel (resolução, presets, filtros, upscaling, Modo Desempenho). No painel da Boosteroid, um widget flutuante permite escolher a resolução antes de iniciar um jogo."
+        "question": "Como eu controlo o otimizador?",
+        "answer": "Inicie um jogo na Boosteroid e abra o menu do jogo: o Optimizer Plus adiciona o painel dele ali (resolução, presets, filtros, upscaling, Modo de Desempenho). No painel da Boosteroid, um widget flutuante permite escolher a resolução antes de iniciar um jogo."
       }
-    }
+    },
+    "guideLink": "Melhor navegador, resolução e configurações: leia o guia"
   },
   "download": {
     "badge": "PRONTO PARA BAIXAR",
     "title": "Pronto para Melhorar o Seu",
     "titleHighlight": "Cloud Gaming?",
-    "description": "Junte-se a milhares de jogadores que já",
-    "descriptionFree": "desfrutam de uma melhor experiência de cloud gaming.",
-    "descriptionEnd": "Gratuito, Open Source e poderoso.",
-    "feature4K": "Suporte 4K",
-    "featureVisuals": "Visuais Melhorados",
-    "featureLatency": "Menor Latência",
-    "installButton": "Instalar Script Tampermonkey",
+    "description": "Baixe o Boosteroid Optimizer Plus",
+    "descriptionFree": "de graça",
+    "descriptionEnd": "e aproveite o melhor do cloud gaming:",
+    "feature4K": "resolução 4K",
+    "featureVisuals": "imagem melhorada",
+    "featureLatency": "latência ultrabaixa",
+    "installButton": "Instalar o Script",
     "githubButton": "Ver no GitHub",
-    "joinButton": "Entrar no Discord",
-    "requiresTampermonkey": "Requer a extensão Tampermonkey",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Entrar na Boosteroid",
+    "requiresTampermonkey": "Requer a extensão Tampermonkey.",
+    "mobileCompatible": "Funciona no celular: smartphones, tablets e modo PWA",
     "getItHere": "baixe aqui"
   },
   "demo": {
@@ -141,7 +143,7 @@
     "presets": {
       "default": "Padrão",
       "defaultDesc": "Equilibrado para a maioria",
-      "cinematic": "Cinemático",
+      "cinematic": "Cinematográfico",
       "cinematicDesc": "Cores ricas e contraste profundo",
       "competitive": "Competitivo",
       "competitiveDesc": "Processamento mínimo para velocidade",

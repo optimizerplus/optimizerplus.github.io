@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Forzar 4K y Upscaling para Cloud Gaming",
-    "description": "Desbloquea todo el potencial de tu experiencia Boosteroid. Fuerza resolución 4K, upscaling inteligente, filtros de video y latencia ultra baja en cualquier monitor."
+    "title": "Boosteroid Optimizer Plus: 4K, resolución y 120 FPS (gratis)",
+    "description": "Script gratis para Boosteroid en el navegador: juega en 4K, cambia la resolución (también ultrawide), 120 FPS en cualquier pantalla, imagen más nítida y menos input lag."
   },
   "nav": {
     "features": "Características",
     "install": "Instalar",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Guía"
   },
   "hero": {
     "badge": "v6.1.5 — Edición Smart Quality",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "¿Es seguro / me banearán?",
-        "answer": "Este script solo funciona del lado del cliente en tu navegador. No modifica archivos del juego ni servidores de Boosteroid. Cero riesgo de baneo. Piénsalo como ajustar la configuración del monitor o la nitidez del controlador GPU."
+        "answer": "El script funciona solo en tu navegador. Cambia cómo el navegador recibe y muestra el stream. Nunca toca los juegos ni los servidores de Boosteroid, como los ajustes del monitor o la nitidez del controlador de la GPU. Es un proyecto de fans no oficial, no lo hace Boosteroid: úsalo bajo tu propio riesgo."
       },
       "q4": {
         "question": "¿Por qué bajan mis FPS con los filtros activados?",
-        "answer": "Los filtros pesados (Claridad, Reducción de ruido, Deband) son intensivos en GPU. Activa el Modo Rendimiento vía Ctrl+Alt+P o dashboard. El script ajusta automáticamente la intensidad de los filtros según el nivel de tu dispositivo."
+        "answer": "Los filtros pesados (Claridad, Reducción de ruido, Deband) exigen mucho a la GPU. Activa el Modo Rendimiento en el panel de Optimizer Plus del menú del juego. El script también adapta la intensidad de los filtros al nivel de tu dispositivo."
       },
       "q5": {
         "question": "¿Qué codec usa el script?",
@@ -115,23 +116,24 @@
         "question": "¿Cómo controlo el optimizador?",
         "answer": "Inicia un juego en Boosteroid y abre el menú del juego: Optimizer Plus añade allí su panel (resolución, presets, filtros, escalado, Modo Rendimiento). En el panel de Boosteroid, un widget flotante permite elegir la resolución antes de lanzar un juego."
       }
-    }
+    },
+    "guideLink": "Mejor navegador, resolución y ajustes: lee la guía"
   },
   "download": {
     "badge": "LISTO PARA DESCARGAR",
     "title": "¿Listo para Mejorar tu",
     "titleHighlight": "Cloud Gaming?",
-    "description": "Únete a miles de jugadores que ya disfrutan de",
-    "descriptionFree": "una mejor experiencia de juego en la nube.",
-    "descriptionEnd": "Gratis, Open Source y potente.",
-    "feature4K": "Soporte 4K",
-    "featureVisuals": "Visuales Mejorados",
-    "featureLatency": "Menor Latencia",
-    "installButton": "Instalar Script Tampermonkey",
+    "description": "Descarga Boosteroid Optimizer Plus",
+    "descriptionFree": "gratis",
+    "descriptionEnd": "y disfruta del cloud gaming en su mejor versión:",
+    "feature4K": "resolución 4K",
+    "featureVisuals": "mejor imagen",
+    "featureLatency": "latencia ultrabaja",
+    "installButton": "Instalar Script",
     "githubButton": "Ver en GitHub",
-    "joinButton": "Unirse a Discord",
-    "requiresTampermonkey": "Requiere la extensión Tampermonkey",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Unirse a Boosteroid",
+    "requiresTampermonkey": "Requiere la extensión Tampermonkey.",
+    "mobileCompatible": "Compatible con móviles: teléfonos, tablets y modo PWA",
     "getItHere": "consíguelo aquí"
   },
   "demo": {

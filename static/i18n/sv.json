@@ -1,12 +1,13 @@
 {
   "meta": {
-    "title": "Boosteroid Optimizer Plus | Tvingad 4K & Uppskalning för Molnspel",
-    "description": "Lås upp den fulla potentialen i din Boosteroid-upplevelse. Tvinga 4K-upplösning, smart uppskalning, videofilter och ultralåg latens på vilken bildskärm som helst."
+    "title": "Boosteroid Optimizer Plus: 4K, upplösning och 120 FPS (gratis)",
+    "description": "Gratis skript för Boosteroid i webbläsaren: spela i 4K, ändra upplösning (även ultrawide), 120 FPS på alla skärmar, skarpare bild och mindre fördröjning."
   },
   "nav": {
     "features": "Funktioner",
     "install": "Installation",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "guide": "Guide"
   },
   "hero": {
     "badge": "v6.1.5 — Zero-Latency Edition",
@@ -101,11 +102,11 @@
       },
       "q3": {
         "question": "Är det säkert / blir jag bannad?",
-        "answer": "Detta skript körs endast på klientsidan i din webbläsare. Det modifierar inte spelfiler eller Boosteroid-servrar. Noll risk för bann. Tänk på det som att justera bildskärmsinställningar eller GPU-drivrutinens skärpa."
+        "answer": "Skriptet körs bara i din webbläsare. Det ändrar hur webbläsaren tar emot och visar strömmen. Det rör aldrig spelen eller Boosteroids servrar, ungefär som bildskärmsinställningar eller skärpa i grafikdrivrutinen. Det är ett inofficiellt fanprojekt som inte görs av Boosteroid: du använder det på egen risk."
       },
       "q4": {
         "question": "Varför sjunker min FPS med filter aktiverade?",
-        "answer": "Tunga filter (Klarhet, Brusreducering, Deband) är GPU-intensiva. Aktivera prestandaläge via Ctrl+Alt+P eller kontrollpanelen. Skriptet justerar automatiskt filterintensitet baserat på din enhetsnivå."
+        "answer": "Tunga filter (Klarhet, Brusreducering, Deband) belastar grafikkortet mycket. Slå på Prestandaläge i Optimizer Plus-panelen i spelmenyn. Skriptet anpassar också filtrens styrka efter din enhets nivå."
       },
       "q5": {
         "question": "Vilken codec använder skriptet?",
@@ -115,23 +116,24 @@
         "question": "Hur styr jag optimeraren?",
         "answer": "Starta ett spel på Boosteroid och öppna spelmenyn: Optimizer Plus lägger till sin panel där (upplösning, förinställningar, filter, uppskalning, prestandaläge). På Boosteroids instrumentpanel låter en flytande widget dig välja upplösning innan du startar ett spel."
       }
-    }
+    },
+    "guideLink": "Bästa webbläsare, upplösning och inställningar: läs guiden"
   },
   "download": {
     "badge": "REDO ATT LADDA NER",
     "title": "Redo att Förbättra Ditt",
     "titleHighlight": "Molnspelande?",
-    "description": "Gå med tusentals spelare som redan",
-    "descriptionFree": "njuter av en bättre molnspelupplevelse.",
-    "descriptionEnd": "Gratis, öppen källkod och kraftfull.",
-    "feature4K": "4K-Stöd",
-    "featureVisuals": "Förbättrad Grafik",
-    "featureLatency": "Lägre Latens",
-    "installButton": "Installera Tampermonkey-script",
+    "description": "Ladda ner Boosteroid Optimizer Plus",
+    "descriptionFree": "gratis",
+    "descriptionEnd": "och upplev molnspel när det är som bäst:",
+    "feature4K": "4K-upplösning",
+    "featureVisuals": "bättre bild",
+    "featureLatency": "mycket låg fördröjning",
+    "installButton": "Installera skriptet",
     "githubButton": "Visa på GitHub",
-    "joinButton": "Gå med i Discord",
-    "requiresTampermonkey": "Kräver Tampermonkey-tillägg",
-    "mobileCompatible": "Mobile compatible - Phones, tablets and PWA mode",
+    "joinButton": "Gå med i Boosteroid",
+    "requiresTampermonkey": "Kräver tillägget Tampermonkey.",
+    "mobileCompatible": "Fungerar även i mobilen: telefoner, surfplattor och PWA-läge",
     "getItHere": "ladda ner här"
   },
   "demo": {

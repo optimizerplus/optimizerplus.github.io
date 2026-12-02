@@ -3,6 +3,15 @@
     <title>{{ section.title }}</title>
     <meta name="description" content="{{ section.description }}" />
 {%- endblock meta %}
+{% block head_extra %}
+    {#- Text-only page: fonts arriving late would shift the whole article #}
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/vcr-osd-mono.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/walkway-black.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/sofia-sans-{% if lang == "ru" or lang == "uk" %}cyrillic{% else %}latin{% endif %}.woff2" crossorigin />
+    {%- if lang in ["pl", "cs", "sk", "hu", "ro", "tr"] %}
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/sofia-sans-latin-ext.woff2" crossorigin />
+    {%- endif %}
+{%- endblock head_extra %}
 {% block seo %}
     {%- set l = lang %}
     {%- set t = load_data(path="static/i18n/" ~ l ~ ".json") %}
@@ -70,7 +79,7 @@
       <img src="/logo.webp" width="40" height="40" alt="" class="w-10 h-10" />
       <span>Optimizer Plus</span>
     </a>
-    <a href="{{ home }}#download" class="opt-btn-primary text-sm px-4 py-2">{{ t.download.installButton }}</a>
+    <a href="{{ home }}#download" class="bg-boo-blue hover:bg-boo-blue/80 text-boo-dark font-bold rounded-lg transition-colors text-sm px-4 py-2">{{ t.download.installButton }}</a>
   </div>
 </header>
 <main id="main-content" class="max-w-3xl mx-auto px-4 sm:px-6 py-10">
@@ -85,7 +94,7 @@
   <div class="mt-12 p-6 rounded-2xl border border-boo-blue/30 bg-boo-blue/5 flex flex-col sm:flex-row gap-4 justify-center">
     <a
       href="https://raw.githubusercontent.com/optimizerplus/optimizer-plus/main/Boosteroid-Optimizer-Plus.user.js"
-      class="opt-btn-primary px-6 py-3 text-center"
+      class="bg-boo-blue hover:bg-boo-blue/80 text-boo-dark font-bold rounded-lg transition-colors px-6 py-3 text-center"
       >{{ t.download.installButton }}</a
     >
     <a

@@ -1322,9 +1322,16 @@ h1, h2, h3 {
 
 
 /* Guide pages (content/guide/*.md): Markdown prose on the dark theme */
+/* Arial scaled to Sofia Sans width (measured 0.93) so the text does not reflow when the font arrives */
+@font-face {
+  font-family: 'Sofia Sans Fallback';
+  src: local('Arial'), local('Helvetica'), local('Liberation Sans');
+  size-adjust: 93%;
+}
 .guide {
-  font-family: 'Sofia Sans', sans-serif;
+  font-family: 'Sofia Sans', 'Sofia Sans Fallback', sans-serif;
   font-size: 1.0625rem;
+  line-height: 1.7;
   color: rgba(255, 255, 255, 0.8);
 }
 .guide h2 {
